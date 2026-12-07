@@ -1,0 +1,67 @@
+data:
+  raw_dir: "data/raw"
+  results_dir: "results"
+
+cv:
+  n_splits: 5
+  random_state: 42
+
+features:
+  use_feature_engineering: true
+
+models:
+  ridge:
+    enabled: true
+    alpha: 10.0
+  linear_regression:
+    enabled: true
+  lasso:
+    enabled: true
+    alpha: 0.0005
+  elasticnet:
+    enabled: true
+    alpha: 0.0005
+    l1_ratio: 0.5
+  knn:
+    enabled: true
+    n_neighbors: 9
+    weights: "distance"
+  decision_tree:
+    enabled: true
+    max_depth: 8
+    random_state: 42
+
+  random_forest:
+    enabled: true
+    n_estimators: 200
+    max_depth: null
+    random_state: 42
+
+  hist_gb:
+    enabled: true
+    max_iter: 500
+    learning_rate: 0.05
+    max_leaf_nodes: 31
+    random_state: 42
+
+  catboost:
+    enabled: true
+    iterations: 800
+    depth: 6
+    learning_rate: 0.05
+    random_seed: 42
+
+  mlp:
+    enabled: true
+    hidden_dims: [128, 64]
+    dropout: 0.2
+    lr: 0.001
+    weight_decay: 0.0001
+    batch_size: 32
+    epochs: 150
+    patience: 20
+    random_state: 42
+
+ensemble:
+  enabled: false
+  stacking_alpha: 1.0

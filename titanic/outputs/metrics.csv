@@ -1,0 +1,12 @@
+model,cv_accuracy,std_accuracy,cv_roc_auc,cv_f1
+XGBoost,0.844,0.01813,0.88169,0.78779
+HistGradientBoosting,0.84287,0.02124,0.87557,0.78852
+Ensemble_Stacking_Ridge,0.84175,0.0,0.87895,0.78861
+Ensemble_SoftVoting,0.84063,0.0,0.88011,0.78806
+Ensemble_Stacking_LogReg,0.84063,0.0,0.87847,0.78743
+CatBoost,0.83726,0.02,0.878,0.77863
+RandomForest,0.83389,0.0087,0.87205,0.77301
+LogisticRegression,0.82828,0.01377,0.87403,0.77333
+PyTorch_MLP,0.82267,0.0244,0.86739,0.75542
+DecisionTree,0.82155,0.01502,0.85575,0.76233
+KNN,0.8193,0.01814,0.86108,0.76565
